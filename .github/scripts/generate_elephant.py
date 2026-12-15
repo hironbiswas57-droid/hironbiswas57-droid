@@ -206,7 +206,6 @@ def main() -> None:
         disposal=1,
     )
     print(f"Rendered {len(active)} contribution trees across {columns}×{rows} cells: {output}")
-    source.unlink(missing_ok=True)
 
 
 if __name__ == "__main__":

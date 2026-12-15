@@ -25,11 +25,11 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           outputs: dist/contribution-source.svg
       - name: Render the tree contribution grid and elephant loop
-        run: python .github/scripts/generate_elephant.py dist/contribution-source.svg dist/github-contribution-elephant.gif
+        run: python .github/scripts/generate_elephant.py dist/contribution-source.svg elephant-dist/github-contribution-elephant.gif
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
-          build_dir: dist
+          build_dir: elephant-dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
