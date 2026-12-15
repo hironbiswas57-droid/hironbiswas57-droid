@@ -1,4 +1,4 @@
-name: Generate contribution snake
+name: Generate contribution elephant
 
 on:
   push:
@@ -14,17 +14,22 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install GIF renderer
+        run: python -m pip install Pillow
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+          outputs: dist/contribution-source.svg
+      - name: Render the tree contribution grid and elephant loop
+        run: python .github/scripts/generate_elephant.py dist/contribution-source.svg dist/github-contribution-elephant.gif
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
 

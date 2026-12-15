@@ -42,16 +42,12 @@ I build projects across **AI-assisted applications, data analytics, educational 
 | Deployment, containers and CI | [AstraTrack AI](https://github.com/hironbiswas57-droid/astratrack), [LearnMate AI](https://github.com/hironbiswas57-droid/LEARNINGBUDDY), [Stillwell](https://github.com/hironbiswas57-droid/mentalhealthmodel_), [Cyberbull](https://github.com/hironbiswas57-droid/cyberbull) |
 | UI/UX evaluation and responsive design | [AI-Assisted UI Design](https://github.com/hironbiswas57-droid/AI-Assisted-UI-Design-Vercel-v0-vs-Meta-AI), [LearnMate AI](https://github.com/hironbiswas57-droid/LEARNINGBUDDY), [Cyberbull](https://github.com/hironbiswas57-droid/cyberbull) |
 
-## Contribution snake
+## Contribution elephant
 
-The snake image is generated from this account’s contribution graph by the workflow in [`.github/workflows/generate-snake.yml`](.github/workflows/generate-snake.yml). It updates the `output` branch on the scheduled run or when manually triggered.
+Each active day in my GitHub contribution graph grows a tree; greener, taller trees represent more activity. The elephant stomps each contribution tree in turn, walks back to the start, and the grove grows back for another loop. The animation is regenerated from the live contribution grid by [the elephant workflow](.github/workflows/generate-elephant.yml).
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hironbiswas57-droid/hironbiswas57-droid/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hironbiswas57-droid/hironbiswas57-droid/output/github-contribution-grid-snake.svg">
-    <img alt="Animated snake traversing my GitHub contribution graph" src="https://raw.githubusercontent.com/hironbiswas57-droid/hironbiswas57-droid/output/github-contribution-grid-snake.svg">
-  </picture>
+  <img src="https://raw.githubusercontent.com/hironbiswas57-droid/hironbiswas57-droid/output/github-contribution-elephant.gif" width="880" alt="An elephant stomps the trees in my GitHub contribution graph, returns to the start, and repeats" />
 </p>
 
 ---
