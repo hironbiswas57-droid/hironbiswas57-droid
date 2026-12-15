@@ -1,7 +1,7 @@
 # Hi, I'm Hiron Biswas 👋
 
 <p align="center">
-  <img src="assets/profile-pixel-transition.gif" width="180" alt="Animated pixel art avatar transitioning from scattered pixels to a profile portrait" />
+  <img src="https://raw.githubusercontent.com/hironbiswas57-droid/hironbiswas57-droid/main/assets/profile-pixel-transition.gif" width="180" alt="Animated pixel art avatar transitioning from scattered pixels to a profile portrait" />
 </p>
 
 <p align="center">
@@ -57,4 +57,5 @@ The snake image is generated from this account’s contribution graph by the wor
 ---
 
 <p align="center"><i>Always learning by building, testing, and refining.</i></p>
+
 
