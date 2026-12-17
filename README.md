@@ -9,38 +9,44 @@
   <a href="https://github.com/hironbiswas57-droid">GitHub</a>
 </p>
 
-I build projects across **AI-assisted applications, data analytics, educational tools, astronomy, and defensive security interfaces**. This profile README summarizes the tools documented in my repositories and the skills demonstrated in each project.
+I’m a builder exploring the space where AI, thoughtful design, and practical software meet. I turn ideas into working prototypes, learn across the stack, and refine projects through hands-on experimentation—from astronomy and education to analytics, wellbeing, and security.
 
-## Projects, tools & skills
+## 🧰 Skillbox
 
-| Project | Backend | Frontend | APIs / integrations | Database / data | AI models & tools | Languages & other tools | Skills demonstrated |
-|---|---|---|---|---|---|---|---|
-| [LearnMate AI](https://github.com/hironbiswas57-droid/LEARNINGBUDDY) | Python API; FastAPI (per project architecture), Docker | React, Vite, Tailwind CSS; HTML landing page | REST API; optional OpenAI-compatible LLM adapter; Render | SQLite; learner records, study data | Optional configurable LLM/reviewer; local mock tutor | Python, JavaScript, HTML, CSS; GitHub Actions, Docker, Render | Full-stack integration, API design, authentication, SQLite data modeling, PDF processing, responsive UI, CI/CD, deployment, AI safety labels |
-| [Stillwell](https://github.com/hironbiswas57-droid/mentalhealthmodel_) | Node.js, Express | React, Vite | Hugging Face Inference Providers; `openai/gpt-oss-20b:fastest` | SQLite; encrypted account-scoped memory | Hugging Face Inference Providers; GPT-OSS 20B | JavaScript, SQL; Docker, Caddy, AES-256-GCM, scrypt | Full-stack app development, authentication, encrypted storage, consent-based memory, API security, deployment |
-| [AstraTrack AI](https://github.com/hironbiswas57-droid/astratrack) | Python, FastAPI | HTML, CSS, JavaScript; astronomy visualizations | NASA Open APIs, JPL Horizons, Wikimedia OpenSearch; optional Gemini/OpenAI | SQLite catalog and chat memory | Rule-based specialist agents; optional Gemini or OpenAI synthesis | Python, JavaScript; Docker, Uvicorn, TLS, Render | REST API development, scientific modeling, multi-agent orchestration, data visualization, provider fallbacks, testing, deployment |
-| [Drive-bot](https://github.com/hironbiswas57-droid/Drive-bot) | Node.js | Browser UI and terminal CLI | Google Drive API v3; OAuth 2.0 | Google Docs, Sheets and Drive files; in-memory mock Drive | Gemini (`gemini-2.5-flash` configured by default) | JavaScript, Node.js; ES modules | Tool-using/ReAct agent loop, OAuth, API integration, file search and extraction, multi-turn chat, mock service design |
-| [Cyberbull](https://github.com/hironbiswas57-droid/cyberbull) | No deployed backend; optional JSON API starter | TypeScript static dashboard | No live external API; media API is a placeholder | Browser-local in-memory demo data | Simulated signals only; no model provider configured | TypeScript, JavaScript, Node.js; Render | Dashboard UI, defensive-security concepts, static deployment, clear labeling of simulation boundaries |
-| [Healthcare Analysis](https://github.com/hironbiswas57-droid/HEALTHCARE_ANALYSIS.) | SQL analysis | Power BI dashboards; Excel tables | No application API documented | PostgreSQL; Excel workbooks | ChatGPT, Gemini, Claude used for data collection/cleansing support | SQL; PostgreSQL, Power BI, Excel, PowerPoint | Data cleaning, relational data, healthcare analytics, dashboarding, insight communication |
-| [Calculus Toolkit](https://github.com/hironbiswas57-droid/CALCULUS_TOOLKIT) | None documented | HTML interactive formula library | None documented | None documented | None documented | HTML (documented); web UI | Organizing calculus reference material, interactive frontend development |
-| [AI-Assisted UI Design: v0 vs Meta AI](https://github.com/hironbiswas57-droid/AI-Assisted-UI-Design-Vercel-v0-vs-Meta-AI) | Not applicable / not documented | AI-generated interfaces evaluated for responsive UI/UX | Vercel v0; Meta AI | None documented | Vercel v0 and Meta AI (design/code generation tools) | Frontend design and evaluation; GitHub | Comparative UI/UX evaluation, responsive design review, visual hierarchy, interaction and accessibility assessment |
+<p align="center">
+  <img src="https://img.shields.io/badge/Prompt_Engineering-🧠-7C3AED?style=for-the-badge" alt="Prompt engineering" />
+  <img src="https://img.shields.io/badge/Design_Thinking-💡-F59E0B?style=for-the-badge" alt="Design thinking" />
+  <img src="https://img.shields.io/badge/System_Architecture-🏛️-2563EB?style=for-the-badge" alt="System architecture" />
+  <img src="https://img.shields.io/badge/Ideation_%26_Implementation-🛠️-16A34A?style=for-the-badge" alt="Ideation and implementation" />
+  <img src="https://img.shields.io/badge/PostgreSQL-🐘-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/API_Key_Handling-🔐-475569?style=for-the-badge" alt="API key handling" />
+  <img src="https://img.shields.io/badge/Basic_Linux_Commands-🐧-111827?style=for-the-badge&logo=linux&logoColor=white" alt="Basic Linux commands" />
+  <img src="https://img.shields.io/badge/C_Programming-💻-A8B9CC?style=for-the-badge&logo=c&logoColor=white" alt="C programming" />
+  <img src="https://img.shields.io/badge/Antigravity-🚀-EC4899?style=for-the-badge" alt="Antigravity" />
+  <img src="https://img.shields.io/badge/Google_AI_Studio-✨-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google AI Studio" />
+  <img src="https://img.shields.io/badge/OpenAI_Codex-🤖-111827?style=for-the-badge&logo=openai&logoColor=white" alt="Codex" />
+  <img src="https://img.shields.io/badge/Claude-🟠-D97757?style=for-the-badge" alt="Claude" />
+</p>
 
-> Stack entries are based on each repository’s README and available project documentation. “Not documented” means the repository description did not identify a tool or technology; it is not an inference that the project could never use one.
+## 🚀 Projects
 
-## Skills shown across my projects
+Stacks and interface credits below are drawn from repository documentation. “Not documented” means the repository does not identify a specific vibe-coding interface.
 
-| Skill | Where I have demonstrated it |
-|---|---|
-| Python backend and REST APIs | [AstraTrack AI](https://github.com/hironbiswas57-droid/astratrack), [LearnMate AI](https://github.com/hironbiswas57-droid/LEARNINGBUDDY) |
-| JavaScript / Node.js application development | [Drive-bot](https://github.com/hironbiswas57-droid/Drive-bot), [Stillwell](https://github.com/hironbiswas57-droid/mentalhealthmodel_) |
-| React and frontend development | [LearnMate AI](https://github.com/hironbiswas57-droid/LEARNINGBUDDY), [Stillwell](https://github.com/hironbiswas57-droid/mentalhealthmodel_) |
-| TypeScript dashboard development | [Cyberbull](https://github.com/hironbiswas57-droid/cyberbull) |
-| SQL, relational databases and data analysis | [Healthcare Analysis](https://github.com/hironbiswas57-droid/HEALTHCARE_ANALYSIS.), [LearnMate AI](https://github.com/hironbiswas57-droid/LEARNINGBUDDY), [Stillwell](https://github.com/hironbiswas57-droid/mentalhealthmodel_) |
-| AI integration and agent workflows | [Drive-bot](https://github.com/hironbiswas57-droid/Drive-bot), [AstraTrack AI](https://github.com/hironbiswas57-droid/astratrack), [Stillwell](https://github.com/hironbiswas57-droid/mentalhealthmodel_), [LearnMate AI](https://github.com/hironbiswas57-droid/LEARNINGBUDDY) |
-| API integrations and OAuth | [Drive-bot](https://github.com/hironbiswas57-droid/Drive-bot), [AstraTrack AI](https://github.com/hironbiswas57-droid/astratrack) |
-| Data visualization and dashboards | [Healthcare Analysis](https://github.com/hironbiswas57-droid/HEALTHCARE_ANALYSIS.), [AstraTrack AI](https://github.com/hironbiswas57-droid/astratrack), [Cyberbull](https://github.com/hironbiswas57-droid/cyberbull) |
-| Authentication, privacy and secure data handling | [Stillwell](https://github.com/hironbiswas57-droid/mentalhealthmodel_), [LearnMate AI](https://github.com/hironbiswas57-droid/LEARNINGBUDDY) |
-| Deployment, containers and CI | [AstraTrack AI](https://github.com/hironbiswas57-droid/astratrack), [LearnMate AI](https://github.com/hironbiswas57-droid/LEARNINGBUDDY), [Stillwell](https://github.com/hironbiswas57-droid/mentalhealthmodel_), [Cyberbull](https://github.com/hironbiswas57-droid/cyberbull) |
-| UI/UX evaluation and responsive design | [AI-Assisted UI Design](https://github.com/hironbiswas57-droid/AI-Assisted-UI-Design-Vercel-v0-vs-Meta-AI), [LearnMate AI](https://github.com/hironbiswas57-droid/LEARNINGBUDDY), [Cyberbull](https://github.com/hironbiswas57-droid/cyberbull) |
+| Project | Stack | Vibe-coding interface / build tools |
+|---|---|---|
+| [LearnMate AI](https://github.com/hironbiswas57-droid/LEARNINGBUDDY) | Python, FastAPI, React, Vite, Tailwind CSS, SQLite, Docker, Render | Not documented; React/Vite app and optional OpenAI-compatible LLM |
+| [Stillwell](https://github.com/hironbiswas57-droid/mentalhealthmodel_) | Node.js, Express, React, Vite, SQLite, Hugging Face Inference Providers, Docker, Caddy | Not documented |
+| [AstraTrack AI](https://github.com/hironbiswas57-droid/astratrack) | Python, FastAPI, HTML, CSS, JavaScript, SQLite, NASA/JPL APIs, optional Gemini/OpenAI, Docker | Not documented |
+| [Drive-bot](https://github.com/hironbiswas57-droid/Drive-bot) | Node.js, JavaScript, Google Drive API v3, OAuth 2.0, Gemini | Not documented |
+| [Cyberbull](https://github.com/hironbiswas57-droid/cyberbull) | TypeScript, JavaScript, Node.js; static dashboard and optional JSON API starter | Not documented |
+| [Healthcare Analysis](https://github.com/hironbiswas57-droid/HEALTHCARE_ANALYSIS.) | PostgreSQL, SQL, Power BI, Excel, PowerPoint | Not documented |
+| [Calculus Toolkit](https://github.com/hironbiswas57-droid/CALCULUS_TOOLKIT) | HTML; interactive formula library | Not documented |
+| [AI-Assisted UI Design: v0 vs Meta AI](https://github.com/hironbiswas57-droid/AI-Assisted-UI-Design-Vercel-v0-vs-Meta-AI) | Vercel v0, Meta AI; generated interface evaluation | Vercel v0 and Meta AI |
+| [Offbot](https://github.com/hironbiswas57-droid/offbot) | Offline-first retrieval-augmented assistant; artifact-based workspace communication | Not documented |
+
+## 🧭 How I build
+
+I move from a question to a prototype, then make the system useful through iteration: clarify the user need, shape the architecture, connect APIs and data, and improve the interface. My projects are a learning log across AI-assisted development, product thinking, databases, and full-stack implementation.
 
 ## Contribution elephant
 
